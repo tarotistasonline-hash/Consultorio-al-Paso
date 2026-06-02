@@ -61,7 +61,7 @@ export default function App() {
     <div className={`min-h-screen ${isDarkMode ? 'bg-gradient-to-br from-indigo-950 via-slate-900 to-purple-950' : 'bg-gradient-to-br from-indigo-200 via-blue-200 to-teal-200'} flex items-center justify-center p-4 transition-colors`}>
       <div className={`max-w-xl w-full ${isDarkMode ? 'bg-slate-900 border-slate-800' : 'bg-white border-slate-100'} rounded-3xl shadow-xl p-8 space-y-6 border`}>
         <div className="flex justify-between items-center pb-2 border-b border-slate-100/10">
-            <h1 className={`text-3xl font-bold ${isDarkMode ? 'text-slate-100' : 'text-slate-900'} tracking-tight`}>Consultorio al paso</h1>
+            <h1 className={`text-3xl font-bold ${isDarkMode ? 'text-slate-100' : 'text-slate-900'} tracking-tight`}>Consultas Médicas al Paso</h1>
             <button 
                 onClick={() => setIsDarkMode(!isDarkMode)}
                 className={`p-3 rounded-full ${isDarkMode ? 'text-slate-400 hover:bg-slate-800' : 'text-slate-500 hover:bg-slate-100'}`}

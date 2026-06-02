@@ -1,5 +1,5 @@
 {
-  "name": "Consultorio al paso",
+  "name": "Consultas Médicas al Paso",
   "description": "App para consultas rápidas y sencillas.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
